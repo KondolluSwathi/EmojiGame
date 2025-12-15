@@ -1,0 +1,29 @@
+
+.emoji-item {
+  list-style-type: none;
+}
+
+.emoji-btn {
+  width: 100%;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.emoji-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.emoji-icon {
+  width: 60px;
+}

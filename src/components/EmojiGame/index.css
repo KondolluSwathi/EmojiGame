@@ -1,0 +1,23 @@
+.emoji-game-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9796f0, #fbc7d4);
+  display: flex;
+  flex-direction: column;
+}
+
+.emoji-game-body {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emoji-list-container {
+  list-style-type: none;
+  padding-left: 0;
+  width: 90%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
